@@ -1,0 +1,1106 @@
+2025-08-03 13:15:31,316 - src.agents.core - INFO - Loaded 280 customer comments for analysis
+2025-08-03 13:16:32,209 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 13:16:35,901 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 13:16:37,303 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 13:16:55,369 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-08-03 13:17:02,894 - src.agents.core - ERROR - Error in analysis workflow: Error code: 401 - {'error': {'message': 'No auth credentials found', 'code': 401}}
+2025-08-03 13:21:51,990 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 13:22:34,735 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 13:22:38,506 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 13:22:40,426 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 13:22:47,867 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-08-03 13:23:06,153 - src.agents.core - ERROR - Error in analysis workflow: Error code: 401 - {'error': {'message': 'No auth credentials found', 'code': 401}}
+2025-08-03 13:29:17,430 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 13:29:43,132 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 13:29:44,760 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 13:29:44,760 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 13:29:49,912 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-08-03 13:29:54,038 - src.agents.core - ERROR - Error in analysis workflow: Error code: 401 - {'error': {'message': 'No auth credentials found', 'code': 401}}
+2025-08-03 13:38:50,245 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 13:38:52,651 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 13:38:54,265 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 13:38:54,265 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 13:38:59,368 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:00,559 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:01,847 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:02,988 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:04,197 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:05,233 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:06,507 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:08,740 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:10,162 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:39:11,535 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:12,296 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 13:46:12,316 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 13:46:12,316 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 13:46:12,316 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 13:46:13,656 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:14,726 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:17,507 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 502 Bad Gateway"
+2025-08-03 13:46:17,511 - openai._base_client - INFO - Retrying request to /chat/completions in 0.462520 seconds
+2025-08-03 13:46:19,178 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:20,467 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:22,106 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:23,520 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:24,846 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:26,479 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:27,887 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 13:46:28,277 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:14:12,565 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:14:12,571 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:14:12,571 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:14:12,572 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:14:13,769 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:15,003 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:15,907 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:16,858 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:18,309 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:19,242 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:20,243 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:21,130 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:22,234 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:23,377 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:14:23,533 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:15:38,446 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:15:38,460 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:15:38,461 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:15:38,462 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:15:39,453 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:40,560 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:41,503 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:42,574 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:43,507 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:44,610 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:45,687 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:46,695 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:47,770 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:48,840 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:15:49,097 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:18:03,164 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:18:03,170 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:18:03,170 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:18:03,170 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:18:04,262 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:05,698 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:07,266 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:08,221 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:09,150 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:10,176 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:11,162 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:12,458 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:13,588 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:14,768 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:18:15,039 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:23:57,700 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:23:57,705 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:23:57,705 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:23:57,706 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:23:58,911 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:00,258 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:01,248 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:02,352 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:03,550 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:04,682 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:09,834 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:13,005 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:14,090 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:15,144 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:24:15,814 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:32:14,097 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:32:14,104 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:32:14,104 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:32:14,105 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:32:15,207 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:16,131 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:17,084 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:18,143 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:19,087 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:20,057 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:21,292 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 503 Service Unavailable"
+2025-08-03 14:32:21,293 - openai._base_client - INFO - Retrying request to /chat/completions in 0.380153 seconds
+2025-08-03 14:32:22,425 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:24,397 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:25,405 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:27,436 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:28,351 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:30,512 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:32,114 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:33,164 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:32:33,498 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:35:23,725 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:35:23,737 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:35:23,738 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:35:23,738 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:35:24,769 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:26,019 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:27,191 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:28,133 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:29,200 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:30,229 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:32,649 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:34,155 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:35,392 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:37,323 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:39,210 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:40,366 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:42,644 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:44,029 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:45,535 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:47,741 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:35:49,093 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:44:48,020 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:44:48,028 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:44:48,029 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:44:48,029 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:44:50,961 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:44:53,914 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:44:54,987 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:44:56,148 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:44:57,259 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:44:58,338 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:45:00,448 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:45:02,112 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:45:03,424 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:45:04,463 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:45:07,043 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:45:08,628 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 14:47:14,823 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 14:47:14,828 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 14:47:14,828 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 14:47:14,828 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 14:47:15,921 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:17,139 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:18,320 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:19,506 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:21,045 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:22,880 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:24,877 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:26,330 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:34,076 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:35,470 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:36,704 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 14:47:38,741 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 16:42:30,349 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 16:42:30,373 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 16:42:30,375 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 16:42:30,376 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 16:42:30,377 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 16:42:38,272 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:39,219 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:40,171 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:41,329 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:42,261 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:44,350 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:45,820 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:47,211 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:52,264 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:53,952 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:42:55,364 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:10,295 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 16:48:10,301 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 16:48:10,302 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 16:48:10,302 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 16:48:10,302 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 16:48:11,648 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:12,764 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:13,716 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:15,150 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:16,314 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:18,172 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:19,497 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:20,569 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:22,754 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:24,712 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:25,741 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:25,788 - src.agents.tools - ERROR - Error trying to decode the LLM message
+2025-08-03 16:48:26,559 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:27,672 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:48:28,100 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2025-08-03 16:48:28,101 - src.llm.providers - ERROR - OpenAI API error: Error code: 402 - {'error': {'message': 'Prompt tokens limit exceeded: 8142 > 6877. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 16:48:28,101 - src.agents.core - ERROR - Error in analysis workflow: Error code: 402 - {'error': {'message': 'Prompt tokens limit exceeded: 8142 > 6877. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 16:57:55,886 - src.agents.core - INFO - Loaded 216 customer comments for analysis
+2025-08-03 16:57:55,893 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 16:57:55,893 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 16:57:55,893 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 16:57:55,893 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 16:57:57,661 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:57:59,013 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:57:59,929 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:00,921 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:01,909 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:03,735 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:04,895 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:06,069 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:07,992 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:09,990 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:11,002 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:12,785 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:13,936 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 16:58:14,581 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2025-08-03 16:58:14,581 - src.llm.providers - ERROR - OpenAI API error: Error code: 402 - {'error': {'message': 'Prompt tokens limit exceeded: 8142 > 4299. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 16:58:14,582 - src.agents.core - ERROR - Error in analysis workflow: Error code: 402 - {'error': {'message': 'Prompt tokens limit exceeded: 8142 > 4299. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 17:29:11,830 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 17:29:11,852 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 17:29:11,853 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 17:29:11,854 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 17:29:11,854 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 17:29:13,356 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:14,515 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:15,601 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:16,495 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:17,579 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:19,313 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:20,580 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:21,701 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:23,446 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:25,020 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:25,998 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:29:27,571 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2025-08-03 17:29:27,575 - src.llm.providers - ERROR - OpenAI API error: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 1000 tokens, but can only afford 874. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 17:29:27,577 - src.agents.core - ERROR - Error in analysis workflow: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 1000 tokens, but can only afford 874. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 17:33:12,413 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 17:33:12,432 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 17:33:12,433 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 17:33:12,434 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 17:33:12,435 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 17:33:13,370 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2025-08-03 17:33:13,375 - src.agents.core - ERROR - Error in analysis workflow: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 1000 tokens, but can only afford 874. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 17:35:16,879 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 17:35:16,894 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 17:35:16,895 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 17:35:16,896 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 17:35:16,896 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 17:35:17,956 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2025-08-03 17:35:17,961 - src.agents.core - ERROR - Error in analysis workflow: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 1000 tokens, but can only afford 874. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30jtzc62lZ45MINvU5Sfv4ekGAV'}
+2025-08-03 17:39:12,837 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 17:39:12,858 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 17:39:12,860 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 17:39:12,862 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 17:39:12,864 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 17:39:14,321 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:15,602 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:16,725 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:17,854 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:18,812 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:20,379 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:21,750 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:23,420 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:24,999 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:26,502 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:27,694 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:29,654 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:30,814 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:31,976 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:34,477 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:37,710 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:38,761 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:40,547 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:41,625 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:42,870 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:43,811 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:45,506 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:47,082 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:48,209 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:50,224 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:51,777 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 17:39:52,313 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 18:11:33,316 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 18:13:11,991 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 18:13:12,003 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 18:13:12,004 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 18:13:12,004 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 18:13:13,030 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:14,296 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:15,320 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:16,491 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:17,663 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:19,208 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:20,393 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:21,318 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:23,187 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:24,946 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:26,068 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:27,595 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:28,685 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:30,157 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 18:13:32,196 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:38,996 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 19:13:39,003 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 19:13:39,003 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 19:13:39,003 - __main__ - INFO -    - generate_insights: Generate actionable business insights from customer feedback...
+2025-08-03 19:13:39,003 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 19:13:39,003 - __main__ - INFO -    - aggregate_data: Aggregate results from other tools and prepare for insight g...
+2025-08-03 19:13:40,275 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:41,479 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:43,035 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:44,082 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:45,170 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:46,345 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:47,445 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:49,356 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:50,349 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:54,150 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:55,402 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:56,569 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:58,442 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:13:59,958 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:14:01,203 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:14:03,083 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:14:04,370 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:14:05,721 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:14:07,065 - src.agents.core - ERROR - Error in analysis workflow: InsightGenerationTool.set_analysis_results() missing 2 required positional arguments: 'self' and 'results'
+2025-08-03 19:28:23,394 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 19:28:23,409 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 19:28:23,410 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 19:28:23,410 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 19:28:24,511 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:25,745 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:26,790 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:27,921 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:28,951 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:30,745 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:31,878 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:33,090 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:34,766 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:36,468 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:37,687 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:39,751 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:28:40,868 - src.agents.core - ERROR - Error in analysis workflow: InsightGenerationTool.set_analysis_results() missing 1 required positional argument: 'results'
+2025-08-03 19:32:17,335 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 19:32:17,348 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 19:32:17,348 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 19:32:17,349 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 19:32:18,544 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:19,815 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:21,513 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:22,565 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:23,754 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:25,538 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:27,023 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:28,096 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:29,904 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:31,457 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:32,641 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:34,483 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:35,671 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:37,308 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:39,271 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:41,976 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:32:43,559 - src.agents.core - ERROR - Error in analysis workflow: cannot access local variable 'request' where it is not associated with a value
+2025-08-03 19:51:13,302 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 19:51:13,310 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 19:51:13,310 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 19:51:13,310 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 19:51:14,608 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:15,733 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:16,800 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:17,824 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:18,816 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:20,501 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:21,788 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:23,908 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:25,763 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:27,474 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:28,469 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:30,403 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:31,457 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:33,198 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:35,578 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:37,909 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:51:40,054 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 19:57:42,372 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 19:57:42,379 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 19:57:42,379 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 19:57:42,380 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 19:57:43,626 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:44,913 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:46,020 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:47,065 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:48,972 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:50,863 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:51,964 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:53,206 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:54,725 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:56,408 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:57,607 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:57:59,486 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:58:00,779 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:58:01,940 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:58:03,895 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 19:58:05,972 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 22:45:57,344 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 22:45:57,361 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 22:45:57,363 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 22:45:57,363 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 22:45:58,439 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:45:59,736 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:01,316 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:02,332 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:03,168 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:04,881 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:06,017 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:07,159 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:08,914 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:10,208 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:11,292 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:13,525 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:14,530 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:15,836 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:16,879 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:46:17,118 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 22:47:11,734 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 22:47:11,745 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 22:47:11,745 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 22:47:11,745 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 22:47:12,825 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:13,932 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:15,044 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:16,033 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:17,859 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:19,709 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:21,046 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:22,452 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:24,332 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:25,962 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:27,084 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:28,845 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:29,987 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:31,156 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:33,249 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 22:47:35,338 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:00:30,048 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:00:30,053 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:00:30,053 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:00:30,053 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:00:31,149 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:32,312 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:33,370 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:34,976 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:36,097 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:37,954 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:39,148 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:40,845 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:42,821 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:44,250 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:45,169 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:47,970 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:00:49,837 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:04:04,383 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:04:04,387 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:04:04,387 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:04:04,387 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:04:05,477 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:06,620 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:07,733 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:09,560 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:10,923 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:13,059 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:14,187 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:15,201 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:18,255 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 502 Bad Gateway"
+2025-08-03 23:04:18,256 - openai._base_client - INFO - Retrying request to /chat/completions in 0.438507 seconds
+2025-08-03 23:04:19,495 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:21,230 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:22,227 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:24,505 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:04:26,583 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:06:01,185 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:06:01,196 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:06:01,197 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:06:01,197 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:06:02,200 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:03,381 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:04,432 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:05,609 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:06,955 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:09,043 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:10,161 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:11,509 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:12,358 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:13,838 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:15,075 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:17,030 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:06:18,840 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:09:31,252 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:09:31,264 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:09:31,264 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:09:31,265 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:09:32,305 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:33,643 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:34,644 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:35,690 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:36,927 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:39,106 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:40,350 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:41,270 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:43,559 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:45,463 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:46,566 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:48,376 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:49,676 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:50,952 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:52,913 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:09:53,787 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:13:00,606 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:13:00,617 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:13:00,618 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:13:00,618 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:13:01,744 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:03,041 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:03,975 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:04,987 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:06,046 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:07,946 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:09,250 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:10,662 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:12,492 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:13,815 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:14,980 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:17,134 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:19,187 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 502 Bad Gateway"
+2025-08-03 23:13:19,189 - openai._base_client - INFO - Retrying request to /chat/completions in 0.457959 seconds
+2025-08-03 23:13:20,440 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:21,943 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:22,808 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:13:23,034 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:19:56,124 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:19:56,136 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:19:56,136 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:19:56,136 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:19:57,311 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:19:59,404 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:00,567 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:01,680 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:02,775 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:04,740 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:06,175 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:08,103 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:10,103 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:12,005 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:13,201 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:15,620 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:20:18,070 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:22:41,888 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:22:41,902 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:22:41,903 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:22:41,903 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:22:42,925 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:43,878 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:44,884 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:45,913 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:47,596 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:48,814 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:49,761 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:51,417 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:53,024 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:54,061 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:56,479 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:22:57,755 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:25:33,040 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:25:33,054 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:25:33,054 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:25:33,054 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:25:34,164 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:35,436 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:36,325 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:37,327 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:38,462 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:41,019 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:43,813 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 502 Bad Gateway"
+2025-08-03 23:25:43,815 - openai._base_client - INFO - Retrying request to /chat/completions in 0.404275 seconds
+2025-08-03 23:25:44,943 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:46,166 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:48,349 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:49,897 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:51,251 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:53,063 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:54,357 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:55,584 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:25:57,918 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:26:00,308 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:31:26,525 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:31:26,532 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:31:26,533 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:31:26,533 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:31:27,647 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:28,939 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:30,625 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:31,649 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:32,855 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:35,041 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:36,178 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:37,128 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:38,842 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:40,528 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:41,401 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:44,001 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:44,957 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:45,942 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:31:47,221 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:33:59,845 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:33:59,851 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:33:59,852 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:33:59,852 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:34:01,003 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:02,366 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:04,494 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:05,510 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:06,673 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:08,617 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:09,932 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:11,149 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:13,171 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:14,884 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:16,196 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:18,074 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:34:19,705 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-03 23:35:38,473 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-03 23:35:38,477 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-03 23:35:38,477 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-03 23:35:38,477 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-03 23:35:39,655 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:40,942 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:42,323 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:43,411 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:45,083 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:47,751 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:48,953 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:50,240 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:52,280 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:54,082 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:55,538 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:35:57,758 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:36:01,378 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-03 23:36:02,934 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 09:24:51,406 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:24:54,535 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:24:55,970 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:24:57,146 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:24:58,348 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:00,052 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:02,203 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:03,627 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:10,321 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:17,961 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:20,064 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:21,138 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:23,178 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:24,675 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:25,981 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:29,081 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:25:31,668 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 09:26:21,194 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:26:28,450 - src.agents.core - ERROR - Error in analysis workflow: Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-08-04 09:30:50,039 - langchain_google_genai.chat_models - WARNING - Unexpected argument 'base_url' provided to ChatGoogleGenerativeAI.
+2025-08-04 09:31:17,131 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:31:27,419 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:31:27,420 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:31:27,420 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:31:42,626 - src.agents.core - ERROR - Error in analysis workflow: Invalid argument provided to Gemini: 400 API key not valid. Please pass a valid API key. [reason: "API_KEY_INVALID"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "generativelanguage.googleapis.com"
+}
+, locale: "en-US"
+message: "API key not valid. Please pass a valid API key."
+]
+2025-08-04 09:32:40,224 - langchain_google_genai.chat_models - WARNING - Unexpected argument 'base_url' provided to ChatGoogleGenerativeAI.
+2025-08-04 09:35:09,170 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:35:09,176 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:35:09,176 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:35:09,177 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:35:09,198 - src.agents.core - ERROR - Error in analysis workflow: Completions.create() got an unexpected keyword argument 'google_api_key'
+2025-08-04 09:38:59,918 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:38:59,926 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:38:59,926 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:38:59,926 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:38:59,958 - src.agents.core - ERROR - Error in analysis workflow: Completions.create() got an unexpected keyword argument 'google_api_key'
+2025-08-04 09:40:43,359 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:40:43,367 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:40:43,367 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:40:43,367 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:40:44,225 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-04 09:40:44,228 - src.agents.core - ERROR - Error in analysis workflow: Error code: 400 - {'error': {'message': 'gemini-2.5-flash-lite is not a valid model ID', 'code': 400}, 'user_id': 'user_30nBY83hi7ExhF7ZzGA9A20B0Ex'}
+2025-08-04 09:44:07,033 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:44:07,075 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:44:07,076 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:44:07,076 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:44:08,027 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-04 09:44:08,033 - src.agents.core - ERROR - Error in analysis workflow: Error code: 400 - {'error': {'message': 'google/gemini-1.5-flash is not a valid model ID', 'code': 400}, 'user_id': 'user_30nBY83hi7ExhF7ZzGA9A20B0Ex'}
+2025-08-04 09:44:38,864 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:44:38,874 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:44:38,874 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:44:38,874 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:44:39,690 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-04 09:44:39,691 - src.agents.core - ERROR - Error in analysis workflow: Error code: 400 - {'error': {'message': 'gemini-1.5-flash is not a valid model ID', 'code': 400}, 'user_id': 'user_30nBY83hi7ExhF7ZzGA9A20B0Ex'}
+2025-08-04 09:46:39,253 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:46:39,259 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:46:39,260 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:46:39,261 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:46:40,096 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-08-04 09:46:40,099 - src.agents.core - ERROR - Error in analysis workflow: Error code: 400 - {'error': {'message': 'gemini-flash-1.5 is not a valid model ID', 'code': 400}, 'user_id': 'user_30nBY83hi7ExhF7ZzGA9A20B0Ex'}
+2025-08-04 09:47:44,169 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:47:44,185 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:47:44,185 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:47:44,185 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:47:46,174 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:47:48,184 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:47:50,175 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:47:51,857 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:47:54,844 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:47:58,563 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 09:52:41,802 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:52:41,812 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:52:41,812 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:52:41,813 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:52:43,787 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:45,719 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:48,000 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:49,936 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:51,793 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:53,676 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:55,643 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:57,641 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:52:59,748 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:53:02,009 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:53:02,829 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 09:53:34,705 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:53:34,716 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:53:34,716 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:53:34,716 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:53:36,889 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:53:38,975 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:53:40,896 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:53:42,416 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:53:45,216 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:53:50,748 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 09:57:32,530 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:57:32,538 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:57:32,538 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:57:32,539 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:57:33,764 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:57:35,561 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:57:37,424 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:57:38,836 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:57:41,772 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:57:45,994 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 09:59:00,463 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 09:59:00,476 - __main__ - INFO -    - calculate_data_stats: Calculate statistical metrics for customer comments dataset....
+2025-08-04 09:59:00,476 - __main__ - INFO -    - aggregate_sentiment: Aggregate sentiment analysis results across all comments.
+  ...
+2025-08-04 09:59:00,476 - __main__ - INFO -    - extracting_topics: Extract patterns across all comments....
+2025-08-04 09:59:02,353 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:04,841 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:06,837 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:09,985 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:13,463 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:15,800 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:18,045 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:19,168 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:21,309 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:23,270 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:25,045 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:27,214 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:29,279 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:30,792 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:34,489 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 09:59:38,993 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 10:04:02,032 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 10:04:03,255 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:05,159 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:06,860 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:08,159 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:09,672 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:11,802 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:13,851 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:15,241 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:17,268 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:19,742 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:21,463 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:23,544 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:24,966 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:26,740 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:29,847 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:33,199 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 10:04:33,215 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 10:04:34,910 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:37,219 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:39,178 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:40,853 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:41,853 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:44,106 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:46,239 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:47,194 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:49,768 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:52,939 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:53,960 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:56,561 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:04:59,272 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:05:00,309 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:05:05,164 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 10:05:09,233 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:11:27,873 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:11:29,596 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:31,425 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:34,221 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:36,193 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:37,768 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:39,890 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:41,478 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:45,245 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:48,212 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:50,660 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:11:50,670 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:11:52,335 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:55,121 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:56,828 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:58,674 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:11:59,830 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:01,977 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:04,101 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:05,261 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:07,532 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:10,476 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:11,453 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:13,928 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:16,477 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:17,820 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:21,088 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:12:25,192 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:13:07,293 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:13:08,547 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:10,106 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:11,255 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:12,702 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:14,330 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:16,807 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:18,269 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:19,998 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:23,308 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:25,877 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:13:25,901 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:13:27,765 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:29,612 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:31,947 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:33,746 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:34,859 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:37,661 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:39,843 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:40,884 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:43,471 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:45,772 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:46,841 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:49,392 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:52,216 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:53,715 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:13:57,291 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:14:01,318 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:28:43,387 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:28:44,431 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:45,605 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:46,471 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:47,445 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:48,661 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:50,737 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:52,115 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:53,377 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:55,378 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:57,910 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:28:59,414 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:01,833 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:03,339 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:04,531 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:07,135 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:09,254 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:29:09,263 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:29:10,899 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:12,926 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:14,536 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:16,228 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:29:16,893 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2025-08-04 11:29:16,895 - src.llm.providers - ERROR - OpenAI API error: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 1000 tokens, but can only afford 799. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30nBY83hi7ExhF7ZzGA9A20B0Ex'}
+2025-08-04 11:29:16,895 - src.agents.core - ERROR - Error in analysis workflow: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 1000 tokens, but can only afford 799. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30nBY83hi7ExhF7ZzGA9A20B0Ex'}
+2025-08-04 11:31:04,618 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:31:05,441 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2025-08-04 11:31:05,445 - src.agents.core - ERROR - Error in analysis workflow: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 1000 tokens, but can only afford 790. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None}}, 'user_id': 'user_30nBY83hi7ExhF7ZzGA9A20B0Ex'}
+2025-08-04 11:36:40,812 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:36:44,255 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:46,166 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:47,877 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:49,085 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:50,190 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:51,831 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:53,082 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:54,179 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:55,915 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:57,465 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:36:58,449 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:02,183 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:11,995 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:37:12,037 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:37:13,825 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:16,370 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:18,138 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:19,881 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:20,940 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:22,549 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:24,541 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:25,710 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:30,822 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:32,816 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:33,876 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:35,658 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:37,804 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:39,173 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:41,873 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:37:46,318 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:44:51,102 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:44:52,335 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:44:53,485 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:44:54,584 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:44:55,729 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:44:57,448 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:44:59,136 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:00,501 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:01,952 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:03,852 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:05,531 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 11:45:05,543 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 11:45:07,106 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:09,261 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:11,262 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:13,217 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:14,491 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:16,320 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:18,475 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:19,552 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:21,303 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:23,807 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:25,036 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:27,098 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:28,945 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:30,330 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:33,343 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 11:45:37,209 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 12:35:05,112 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 12:35:06,598 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:07,843 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:08,786 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:12,371 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:15,401 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:16,898 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:18,058 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:19,394 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:21,147 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:22,969 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:24,254 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:26,536 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:28,018 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 12:35:28,029 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 12:35:29,584 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:31,615 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:33,335 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:35,080 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:36,263 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:38,450 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:40,362 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:41,504 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:43,504 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:46,479 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:47,793 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:49,523 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:51,596 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:53,047 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:35:56,207 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 12:36:00,369 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 14:24:35,651 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 14:24:37,118 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:38,257 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:39,280 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:40,317 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:41,755 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:43,404 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:45,575 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:46,652 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:48,090 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:49,929 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:51,345 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:24:53,645 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:18,203 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:19,326 - src.agents.core - INFO - Analysis workflow completed successfully
+2025-08-04 14:25:19,335 - src.agents.core - INFO - Loaded 5 customer comments for analysis
+2025-08-04 14:25:20,765 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:22,831 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:23,841 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:25,547 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:26,552 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:28,728 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:30,499 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:31,699 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:33,760 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:36,153 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:37,621 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:39,209 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:41,262 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:42,764 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:45,454 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-04 14:25:49,113 - src.agents.core - INFO - Analysis workflow completed successfully
